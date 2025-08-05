@@ -1,0 +1,26 @@
+<Window x:Class="ReservaTeatro.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Sistema de Reservación del Teatro Nacional"
+        Height="450" Width="800"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+
+    <Grid>
+        <Grid.Background>
+      <ImageBrush ImageSource="https://i.pinimg.com/736x/8f/74/fe/8f74fe42465e463c06aa6ff77115f919.jpg" Stretch="UniformToFill"/>
+        </Grid.Background>
+
+        <Border Background="#AAFFFFFF" Padding="30" CornerRadius="10" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <StackPanel Width="300">
+                <TextBlock Text="🎭 Teatro Nacional" 
+                           FontSize="24" FontWeight="Bold"
+                           TextAlignment="Center" Margin="0,0,0,30"/>
+                
+                <Button Content="Reservar" Height="40" Margin="0,0,0,20" Click="btnReservar_Click"/>
+                <Button Content="Ver Reservaciones" Height="40" Margin="0,0,0,20" Click="btnConsultar_Click"/>
+                <Button Content="Salir" Height="40" Background="DarkRed" Foreground="White" Click="btnSalir_Click"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

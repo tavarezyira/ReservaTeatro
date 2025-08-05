@@ -1,0 +1,63 @@
+<Window x:Class="ReservaTeatro.ReservarWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Reservar Obra" Height="500" Width="600"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+
+  <Grid>
+    <Grid.Background>
+      <ImageBrush ImageSource="https://i.pinimg.com/736x/3d/4a/69/3d4a6900d5f2d400808e52d665b003f7.jpg" Stretch="UniformToFill"/>
+    </Grid.Background>
+
+    <Border Background="#AAFFFFFF" Padding="30" CornerRadius="10" HorizontalAlignment="Center" VerticalAlignment="Center">
+      <StackPanel Width="300">
+        <Button Content="❌" Width="30" Height="30" HorizontalAlignment="Right" VerticalAlignment="Top"
+    Background="Transparent" BorderBrush="Transparent" FontSize="16" Click="btnCerrar_Click"/>
+        <TextBlock Text="🎟️ Reservar Función"
+                           FontSize="24" FontWeight="Bold"
+                           TextAlignment="Center" Margin="0,0,0,30"/>
+
+        <!-- Obra -->
+        <TextBlock Text="Selecciona la obra:" FontWeight="Bold"/>
+        <ComboBox x:Name="cmbObra" Margin="0,0,0,10" SelectionChanged="cmbObra_SelectionChanged"/>
+
+        <!-- Fecha -->
+        <TextBlock Text="Fecha de la función:" FontWeight="Bold"/>
+        <ComboBox x:Name="cmbFecha" Margin="0,0,0,10" SelectionChanged="cmbFecha_SelectionChanged"/>
+
+        <!-- Hora -->
+        <TextBlock Text="Hora:" FontWeight="Bold"/>
+        <ComboBox x:Name="cmbHora" Margin="0,0,0,10"/>
+
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,20" HorizontalAlignment="Center">
+          <!-- Tipo de asiento -->
+          <StackPanel Width="150" Margin="0,0,10,0">
+            <TextBlock Text="Tipo de asiento:" FontWeight="Bold" Width="136"/>
+            <ComboBox x:Name="cmbAsiento"
+              DisplayMemberPath="Nombre"
+              SelectedValuePath="Id"
+              Height="30"/>
+          </StackPanel>
+
+          <!-- Cantidad de asientos -->
+          <StackPanel Width="150">
+            <TextBlock Text="Cantidad:" FontWeight="Bold" Width="111"/>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+              <Button Content="−" Width="30" Height="30" Click="btnDisminuir_Click"/>
+              <TextBox x:Name="txtCantidad" Text="0" Width="40" Height="30"
+               TextAlignment="Center" Margin="5,0"/>
+              <Button Content="+" Width="30" Height="30" Click="btnAumentar_Click"/>
+            </StackPanel>
+          </StackPanel>
+        </StackPanel>
+
+        <!-- Confirmar -->
+        <Button Content="Confirmar Reservación"
+                        Click="ConfirmarReservacion_Click"
+                        Height="40" Background="DarkRed" Foreground="White"/>
+      </StackPanel>
+    </Border>
+  </Grid>
+</Window>
+

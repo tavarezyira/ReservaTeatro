@@ -1,0 +1,83 @@
+<Window x:Class="ReservaTeatro.AdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gestión de Obras"
+        Height="900" Width="650"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+
+  <Grid>
+    <Grid.Background>
+      <ImageBrush ImageSource="https://i.pinimg.com/736x/3d/4a/69/3d4a6900d5f2d400808e52d665b003f7.jpg" Stretch="UniformToFill"/>
+    </Grid.Background>
+
+    <Border Background="#AAFFFFFF" Padding="25" CornerRadius="10"
+            HorizontalAlignment="Center" VerticalAlignment="Center">
+      <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Width="580">
+
+          <!-- TÍTULO -->
+          <TextBlock Text="🎭 Gestión de Obras Teatrales"
+                     FontSize="24" FontWeight="Bold"
+                     TextAlignment="Center" Margin="0,0,0,20"/>
+
+          <!-- TÍTULO Y DESCRIPCIÓN -->
+          <TextBlock Text="Título:"/>
+          <TextBox x:Name="txtTitulo" Margin="0,0,0,10"/>
+
+          <TextBlock Text="Descripción:"/>
+          <TextBox x:Name="txtDescripcion" Height="60" TextWrapping="Wrap" Margin="0,0,0,10"/>
+
+          <TextBlock Text="Duración (min):"/>
+          <TextBox x:Name="txtDuracion" Margin="0,0,0,10"/>
+
+
+          <!-- GÉNERO -->
+          <TextBlock Text="Género:"/>
+          <ComboBox x:Name="cbGenero" Margin="0,0,0,10"/>
+
+          <!-- DIRECTOR -->
+          <TextBlock Text="Director:"/>
+          <StackPanel Orientation="Horizontal">
+            <ComboBox x:Name="cbDirector" Width="470"/>
+            <Button Content="+" Width="30" Margin="5,0,0,0" Click="AgregarDirector_Click"/>
+          </StackPanel>
+
+          <!-- ACTORES -->
+          <TextBlock Margin="10,10,0,0" Text="Actor/es:"/>
+          <ListBox x:Name="lbActores" SelectionMode="Multiple" Height="100"/>
+          <Button Content="+ Añadir Actor" Width="150" Click="AgregarActor_Click" Margin="0,5,0,10"/>
+
+          <!-- TABLA DE OBRAS -->
+          <DataGrid x:Name="dgObras" AutoGenerateColumns="True" Height="200"
+                    SelectionChanged="dgObras_SelectionChanged"
+                    Background="LightYellow" Margin="0,10,0,10"/>
+
+          <!-- BOTONES CRUD -->
+          <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button x:Name="btnFunciones" Content="Gestionar Funciones"
+                    Click="btnFunciones_Click" Width="150" Margin="5"
+                    Background="RoyalBlue" Foreground="White"/>
+
+            <Button x:Name="btnAgregar" Content="Agregar"
+                    Click="btnAgregar_Click" Width="100" Margin="5"
+                    Background="Green" Foreground="White"/>
+
+            <Button x:Name="btnEditar" Content="Editar"
+                    Click="btnEditar_Click" Width="100" Margin="5"
+                    Background="DarkOrange" Foreground="White"/>
+
+            <Button x:Name="btnEliminar" Content="Eliminar"
+                    Click="btnEliminar_Click" Width="100" Margin="5"
+                    Background="Red" Foreground="White"/>
+          </StackPanel>
+
+          <!-- CERRAR SESIÓN -->
+          <Button Content="Cerrar sesión" Click="btnCerrarSesion_Click"
+                  Width="150" Margin="0,20,0,0" HorizontalAlignment="Center"
+                  Background="DarkRed" Foreground="White"/>
+        </StackPanel>
+      </ScrollViewer>
+    </Border>
+  </Grid>
+</Window>
