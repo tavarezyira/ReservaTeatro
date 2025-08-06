@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|c:\\users\\admin\\source\\repos\\reservateatro\\consultarwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|solutionrelative:consultarwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|c:\\users\\admin\\source\\repos\\reservateatro\\reservarwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|solutionrelative:reservarwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|c:\\users\\admin\\source\\repos\\reservateatro\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|solutionrelative:conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -55,14 +63,6 @@
       "RelativeMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|solutionrelative:actorwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|c:\\users\\admin\\source\\repos\\reservateatro\\consultarwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|solutionrelative:consultarwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|c:\\users\\admin\\source\\repos\\reservateatro\\reservarwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|solutionrelative:reservarwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|c:\\users\\admin\\source\\repos\\reservateatro\\funcioneswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F8037D29-C907-4D41-89A9-ACCC2D29D2D5}|ReservaTeatro.csproj|solutionrelative:funcioneswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -94,7 +94,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -114,7 +114,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "ActorWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ActorWindow.xaml.cs",
               "RelativeDocumentMoniker": "ActorWindow.xaml.cs",
@@ -126,52 +126,49 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "DirectorWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\DirectorWindow.xaml",
               "RelativeDocumentMoniker": "DirectorWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\DirectorWindow.xaml",
               "RelativeToolTip": "DirectorWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-05T13:23:38.351Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-05T13:23:38.351Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "ActorWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ActorWindow.xaml",
               "RelativeDocumentMoniker": "ActorWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ActorWindow.xaml",
               "RelativeToolTip": "ActorWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-05T13:23:05.455Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-05T13:23:05.455Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "ConexionDB.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ConexionDB.cs",
               "RelativeDocumentMoniker": "ConexionDB.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ConexionDB.cs",
               "RelativeToolTip": "ConexionDB.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-07-31T20:15:55.956Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "StartWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\StartWindow.xaml",
               "RelativeDocumentMoniker": "StartWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\StartWindow.xaml",
               "RelativeToolTip": "StartWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-07-28T02:20:15.373Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-28T02:20:15.373Z"
             },
             {
               "$type": "Document",
@@ -187,103 +184,97 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "ConsultarWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ConsultarWindow.xaml",
               "RelativeDocumentMoniker": "ConsultarWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ConsultarWindow.xaml",
               "RelativeToolTip": "ConsultarWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-07-27T17:05:25.704Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-27T17:05:25.704Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 0,
               "Title": "ConsultarWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ConsultarWindow.xaml.cs",
               "RelativeDocumentMoniker": "ConsultarWindow.xaml.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ConsultarWindow.xaml.cs",
               "RelativeToolTip": "ConsultarWindow.xaml.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAwDEAAAA/AAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAIAwwCYAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-27T17:05:32.533Z"
+              "WhenOpened": "2025-07-27T17:05:32.533Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "RegistroWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\RegistroWindow.xaml",
               "RelativeDocumentMoniker": "RegistroWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\RegistroWindow.xaml",
               "RelativeToolTip": "RegistroWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-07-27T17:34:36.141Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-27T17:34:36.141Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "ReservarWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ReservarWindow.xaml",
               "RelativeDocumentMoniker": "ReservarWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ReservarWindow.xaml",
               "RelativeToolTip": "ReservarWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-07-27T17:19:58.468Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-27T17:19:58.468Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "AdminWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\AdminWindow.xaml",
               "RelativeDocumentMoniker": "AdminWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\AdminWindow.xaml",
               "RelativeToolTip": "AdminWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-07-27T18:49:42.543Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-27T18:49:42.543Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "FuncionesWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\FuncionesWindow.xaml",
               "RelativeDocumentMoniker": "FuncionesWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\FuncionesWindow.xaml",
               "RelativeToolTip": "FuncionesWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-07-27T19:54:45.965Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-27T19:54:45.965Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "LoginWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\LoginWindow.xaml",
               "RelativeDocumentMoniker": "LoginWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\LoginWindow.xaml",
               "RelativeToolTip": "LoginWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-07-27T17:32:58.083Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-27T17:32:58.083Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\MainWindow.xaml",
               "RelativeToolTip": "MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-07-27T17:04:48.104Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-27T17:04:48.104Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "AdminWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\AdminWindow.xaml.cs",
               "RelativeDocumentMoniker": "AdminWindow.xaml.cs",
@@ -291,8 +282,7 @@
               "RelativeToolTip": "AdminWindow.xaml.cs",
               "ViewState": "AgIAACQBAAAAAAAAAAAowDYBAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-27T18:50:47.255Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-27T18:50:47.255Z"
             },
             {
               "$type": "Document",
@@ -332,15 +322,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 1,
               "Title": "ReservarWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ReservarWindow.xaml.cs",
               "RelativeDocumentMoniker": "ReservarWindow.xaml.cs",
               "ToolTip": "C:\\Users\\Admin\\source\\repos\\ReservaTeatro\\ReservarWindow.xaml.cs",
               "RelativeToolTip": "ReservarWindow.xaml.cs",
-              "ViewState": "AgIAAO0AAAAAAAAAAAAAwPgAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwB4AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-27T17:05:22.366Z"
+              "WhenOpened": "2025-07-27T17:05:22.366Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",

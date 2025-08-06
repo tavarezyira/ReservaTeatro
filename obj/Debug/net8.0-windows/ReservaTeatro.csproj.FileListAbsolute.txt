@@ -43,3 +43,4 @@ C:\Users\Admin\source\repos\ReservaTeatro\obj\Debug\net8.0-windows\ActorWindow.b
 C:\Users\Admin\source\repos\ReservaTeatro\obj\Debug\net8.0-windows\DirectorWindow.baml
 C:\Users\Admin\source\repos\ReservaTeatro\obj\Debug\net8.0-windows\ActorWindow.g.cs
 C:\Users\Admin\source\repos\ReservaTeatro\obj\Debug\net8.0-windows\DirectorWindow.g.cs
+C:\Users\Admin\source\repos\ReservaTeatro\obj\Debug\net8.0-windows\ReservaTeatro.sourcelink.json

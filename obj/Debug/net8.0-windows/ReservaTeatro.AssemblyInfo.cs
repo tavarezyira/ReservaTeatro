@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ReservaTeatro")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9552c130efdb3745a062e0d63bab4d9024ae6d29")]
 [assembly: System.Reflection.AssemblyProductAttribute("ReservaTeatro")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ReservaTeatro")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
